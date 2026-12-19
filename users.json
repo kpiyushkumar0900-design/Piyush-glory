@@ -1,6 +1,6 @@
 {
   "admin": {
-    "password": "3e2998378ae347d6820272e62bca3ba52e557a4bc793325ee28f0cdc4c4c8b67",
+    "password": "$2a$12$x3H8GF7PBGEguDs9lRiRd.Ci1gRrI2DOuCuLARAj/J4dmATbG33Mi",
     "is_admin": true,
     "credits": 999999,
     "guilds": [],
